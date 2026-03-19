@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modernismo em Movimento | Países</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <header class="site-header">
+        <div class="logo-cluster">
+          <span class="logo-stamp">11MII</span>
+          <div>
+            <p class="logo-title">Modernismo em Movimento</p>
+            <p class="logo-sub">Geografia da arquitetura moderna</p>
+          </div>
+        </div>
+
+        <nav class="main-nav">
+          <a href="index.html" data-nav-link>Index</a>
+          <a href="arquitetos.html" data-nav-link>Arquitetos</a>
+          <a href="design.html" data-nav-link>Design</a>
+          <a href="modernismo.html" data-nav-link>Modernismo</a>
+          <a href="paises.html" data-nav-link>Países</a>
+          <a href="jogo.html" data-nav-link>Jogo</a>
+        </nav>
+      </header>
+
+      <section class="ticker reveal">
+        <div class="ticker-track">
+          <span class="ticker-item">Chicago</span>
+          <span class="ticker-item">Nova Iorque</span>
+          <span class="ticker-item">Buffalo</span>
+          <span class="ticker-item">Oak Park</span>
+          <span class="ticker-item">Pensilvânia</span>
+          <span class="ticker-item">Japão como influência espiritual</span>
+        </div>
+      </section>
+
+      <section class="section reveal">
+        <h1 class="section-title">Países e cidades que moldaram o Modernismo</h1>
+        <p class="section-lead">
+          Embora o centro de gravidade deste percurso esteja nos Estados Unidos, o pensamento moderno de Wright
+          integra referências internacionais, especialmente da arquitetura japonesa e do movimento Arts and Crafts
+          no contexto europeu.
+        </p>
+      </section>
+
+      <section class="section reveal" data-map-shell>
+        <h2 class="section-title">Mapa interativo do Modernismo</h2>
+        <p class="section-lead">
+          Clica nos pontos do mapa para explorar cada região. O filtro por região será atualizado automaticamente.
+        </p>
+
+        <div class="map-shell">
+          <div class="map-stage">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/8/80/World_map_-_low_resolution.svg" alt="Mapa mundi com os focos geográficos do Modernismo" />
+
+            <button
+              class="map-pin active"
+              type="button"
+              style="left: 28%; top: 39%;"
+              data-map-pin
+              data-region="eua"
+              data-title="Estados Unidos"
+              data-text="Chicago, Nova Iorque, Buffalo, Oak Park e Pensilvânia concentram as obras-chave da Escola de Chicago e do Organicismo de Wright."
+              aria-label="Estados Unidos"
+            ></button>
+
+            <button
+              class="map-pin"
+              type="button"
+              style="left: 50%; top: 33%;"
+              data-map-pin
+              data-region="europa"
+              data-title="Europa"
+              data-text="Arts and Crafts e Arte Nova sustentaram a renovação estética e cultural que alimentou a mudança para o Modernismo."
+              aria-label="Europa"
+            ></button>
+
+            <button
+              class="map-pin"
+              type="button"
+              style="left: 83%; top: 43%;"
+              data-map-pin
+              data-region="japao"
+              data-title="Japão"
+              data-text="A arquitetura japonesa influenciou Wright na espiritualidade do lugar e na ideia de complementaridade entre natureza e edifício."
+              aria-label="Japão"
+            ></button>
+          </div>
+
+          <article class="map-detail">
+            <span class="kicker">Leitura geográfica</span>
+            <h3 class="map-detail-title" data-map-title>Estados Unidos</h3>
+            <p class="map-detail-text" data-map-text>
+              Chicago, Nova Iorque, Buffalo, Oak Park e Pensilvânia concentram as obras-chave da Escola de Chicago e do Organicismo de Wright.
+            </p>
+            <p class="map-detail-tip">Dica: podes alternar entre os pontos e os filtros para comparar rapidamente os conteúdos.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section reveal">
+        <div class="filter-row">
+          <button class="filter-btn active" data-filter-btn data-filter="todos" type="button">Todos</button>
+          <button class="filter-btn" data-filter-btn data-filter="eua" type="button">EUA</button>
+          <button class="filter-btn" data-filter-btn data-filter="japao" type="button">Japão</button>
+          <button class="filter-btn" data-filter-btn data-filter="europa" type="button">Europa</button>
+        </div>
+
+        <div class="country-grid">
+          <article class="country-card" data-region="eua">
+            <span class="country-tag">EUA | Chicago</span>
+            <h2 class="country-title">Reconstrução e inovação pós-1871</h2>
+            <p class="country-text">
+              Chicago acelera a modernização com estruturas metálicas, pré-fabricação, elevadores e novos programas,
+              incluindo arranha-céus e habitação coletiva.
+            </p>
+          </article>
+
+          <article class="country-card" data-region="eua">
+            <span class="country-tag">EUA | Nova Iorque</span>
+            <h2 class="country-title">Flatiron e Guggenheim</h2>
+            <p class="country-text">
+              O Flatiron marca a afirmação da cidade vertical no início do século XX; o Guggenheim, já nos anos 50,
+              projeta um percurso museológico orgânico e contínuo.
+            </p>
+          </article>
+
+          <article class="country-card" data-region="eua">
+            <span class="country-tag">EUA | Buffalo</span>
+            <h2 class="country-title">Guaranty Building</h2>
+            <p class="country-text">
+              Sullivan e Adler consolidam a linguagem da Escola de Chicago com estrutura, funcionalidade e expressão
+              formal moderna em contexto empresarial.
+            </p>
+          </article>
+
+          <article class="country-card" data-region="eua">
+            <span class="country-tag">EUA | Oak Park</span>
+            <h2 class="country-title">Casas da Pradaria</h2>
+            <p class="country-text">
+              Em Oak Park, Wright define a linguagem de linhas horizontais, planta assimétrica e fusão interior-exterior,
+              com destaque para a Casa Harry S. Adams.
+            </p>
+          </article>
+
+          <article class="country-card" data-region="eua">
+            <span class="country-tag">EUA | Pensilvânia</span>
+            <h2 class="country-title">Casa da Cascata</h2>
+            <p class="country-text">
+              Obra-síntese do Organicismo: plataformas horizontais sobre a cascata e total diálogo com o meio natural.
+            </p>
+          </article>
+
+          <article class="country-card" data-region="japao">
+            <span class="country-tag">Japão | Influência cultural</span>
+            <h2 class="country-title">Espiritualidade do lugar</h2>
+            <p class="country-text">
+              A arquitetura japonesa influencia Wright na ideia de complementaridade com a Natureza e na interpretação
+              da habitação como experiência espiritual e sensível.
+            </p>
+          </article>
+
+          <article class="country-card" data-region="europa">
+            <span class="country-tag">Europa | Reino Unido</span>
+            <h2 class="country-title">Arts and Crafts</h2>
+            <p class="country-text">
+              Reação ao excesso industrial, defendendo unidade das artes, cultura material local e valor humano no projeto.
+            </p>
+          </article>
+
+          <article class="country-card" data-region="europa">
+            <span class="country-tag">Europa | Arte Nova</span>
+            <h2 class="country-title">Renovação estética</h2>
+            <p class="country-text">
+              Programa de atualização visual e formal da arquitetura e do design, com reflexo direto nas linguagens
+              modernas do início do século XX.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section reveal">
+        <h2 class="section-title">Galeria geográfica</h2>
+        <div class="gallery-grid">
+          <article class="gallery-card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/b/be/The_Rookery%2C_Chicago%2C_IL.jpg" alt="Rookery Building em Chicago" />
+            <div class="gallery-info">
+              <h3 class="gallery-title">Chicago</h3>
+              <p class="gallery-meta">Rookery Building e a linguagem da Escola de Chicago.</p>
+            </div>
+          </article>
+          <article class="gallery-card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Edificio_Fuller_%28Flatiron%29_en_2010_desde_el_Empire_State_crop_boxin.jpg" alt="Flatiron em Nova Iorque" />
+            <div class="gallery-info">
+              <h3 class="gallery-title">Nova Iorque</h3>
+              <p class="gallery-meta">Flatiron e, mais tarde, o Guggenheim como marcos urbanos.</p>
+            </div>
+          </article>
+          <article class="gallery-card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/b/bc/Fallingwater3.jpg" alt="Casa da Cascata na Pensilvânia" />
+            <div class="gallery-info">
+              <h3 class="gallery-title">Pensilvânia</h3>
+              <p class="gallery-meta">Casa da Cascata, ícone absoluto do Organicismo.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <footer class="site-footer reveal">
+       HCA | Francisca Ferreira | 2026 <span id="year"></span>
+      </footer>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modernismo em Movimento | Jogo</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/main.js" defer></script>
+    <script src="js/game.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <header class="site-header">
+        <div class="logo-cluster">
+          <span class="logo-stamp">11MII</span>
+          <div>
+            <p class="logo-title">Modernismo em Movimento</p>
+            <p class="logo-sub">Jogo criativo com todo o conteúdo</p>
+          </div>
+        </div>
+
+        <nav class="main-nav">
+          <a href="index.html" data-nav-link>Index</a>
+          <a href="arquitetos.html" data-nav-link>Arquitetos</a>
+          <a href="design.html" data-nav-link>Design</a>
+          <a href="modernismo.html" data-nav-link>Modernismo</a>
+          <a href="paises.html" data-nav-link>Países</a>
+          <a href="jogo.html" data-nav-link>Jogo</a>
+        </nav>
+      </header>
+
+      <section class="ticker reveal">
+        <div class="ticker-track">
+          <span class="ticker-item">Desafio 1: quiz</span>
+          <span class="ticker-item">Desafio 2: cronologia arrastável</span>
+          <span class="ticker-item">Desafio 3: associar obra e local</span>
+          <span class="ticker-item">Pontuação máxima: 30 pontos</span>
+          <span class="ticker-item">Nível mestre do Modernismo</span>
+        </div>
+      </section>
+
+      <section class="section reveal">
+        <h1 class="section-title">Jogo do Modernismo e Organicismo</h1>
+        <p class="section-lead">
+          Completa os três desafios para provar que dominas toda a matéria: evolução da arquitetura no século XIX,
+          Escola de Chicago, Frank Lloyd Wright e fundamentos do Organicismo.
+        </p>
+      </section>
+
+      <section class="section reveal game-shell">
+        <div class="game-score">
+          <article class="score-card">
+            <p class="score-title">Pontuação atual</p>
+            <p class="score-value" id="scoreValue">0 pts</p>
+          </article>
+          <article class="score-card">
+            <p class="score-title">Progresso global</p>
+            <div class="progress-wrap">
+              <div class="progress-fill" id="progressFill"></div>
+            </div>
+          </article>
+        </div>
+
+        <div class="challenge-grid">
+          <article class="challenge" id="quizChallenge">
+            <h3>Desafio 1 | Quiz rápido</h3>
+            <p class="question-text" id="questionText"></p>
+            <div class="options-grid" id="optionsGrid"></div>
+            <button class="btn btn-secondary hidden" id="nextQuestionBtn" type="button">Próxima pergunta</button>
+            <p class="feedback" id="quizFeedback"></p>
+          </article>
+
+          <article class="challenge" id="timelineChallenge">
+            <h3>Desafio 2 | Ordena a cronologia</h3>
+            <p class="question-text">
+              Arrasta os eventos para a ordem correta, do mais antigo para o mais recente.
+            </p>
+            <ul class="sort-list" id="timelineSortList">
+              <li class="sort-item" draggable="true" data-year="1934">Casa da Cascata, Pensilvânia</li>
+              <li class="sort-item" draggable="true" data-year="1896">Guaranty Building em Buffalo</li>
+              <li class="sort-item" draggable="true" data-year="1908">Casa Robie em Chicago</li>
+              <li class="sort-item" draggable="true" data-year="1871">Grande incêndio de Chicago</li>
+              <li class="sort-item" draggable="true" data-year="1901">Flatiron Building em Nova Iorque</li>
+              <li class="sort-item" draggable="true" data-year="1956">Início do projeto Guggenheim</li>
+            </ul>
+            <div class="cta-row">
+              <button class="btn btn-primary" id="checkTimelineBtn" type="button">Validar cronologia</button>
+            </div>
+            <p class="feedback" id="timelineFeedback"></p>
+          </article>
+
+          <article class="challenge" id="matchChallenge">
+            <h3>Desafio 3 | Associa obra e local</h3>
+            <p class="question-text">Seleciona a localização correta para cada obra.</p>
+            <div class="match-grid">
+              <div class="match-row">
+                <label for="m1">Flatiron Building</label>
+                <select id="m1" data-match-select data-correct="nova-iorque">
+                  <option value="">Escolher...</option>
+                  <option value="nova-iorque">Nova Iorque</option>
+                  <option value="chicago">Chicago</option>
+                  <option value="buffalo">Buffalo</option>
+                  <option value="pensilvania">Pensilvânia</option>
+                </select>
+              </div>
+              <div class="match-row">
+                <label for="m2">Rookery Building</label>
+                <select id="m2" data-match-select data-correct="chicago">
+                  <option value="">Escolher...</option>
+                  <option value="nova-iorque">Nova Iorque</option>
+                  <option value="chicago">Chicago</option>
+                  <option value="buffalo">Buffalo</option>
+                  <option value="oak-park">Oak Park</option>
+                </select>
+              </div>
+              <div class="match-row">
+                <label for="m3">Guaranty Building</label>
+                <select id="m3" data-match-select data-correct="buffalo">
+                  <option value="">Escolher...</option>
+                  <option value="buffalo">Buffalo</option>
+                  <option value="chicago">Chicago</option>
+                  <option value="nova-iorque">Nova Iorque</option>
+                  <option value="pensilvania">Pensilvânia</option>
+                </select>
+              </div>
+              <div class="match-row">
+                <label for="m4">Casa Harry S. Adams</label>
+                <select id="m4" data-match-select data-correct="oak-park">
+                  <option value="">Escolher...</option>
+                  <option value="oak-park">Oak Park</option>
+                  <option value="chicago">Chicago</option>
+                  <option value="tokyo">Tóquio</option>
+                  <option value="buffalo">Buffalo</option>
+                </select>
+              </div>
+              <div class="match-row">
+                <label for="m5">Casa da Cascata</label>
+                <select id="m5" data-match-select data-correct="pensilvania">
+                  <option value="">Escolher...</option>
+                  <option value="nova-iorque">Nova Iorque</option>
+                  <option value="pensilvania">Pensilvânia</option>
+                  <option value="oak-park">Oak Park</option>
+                  <option value="chicago">Chicago</option>
+                </select>
+              </div>
+              <div class="match-row">
+                <label for="m6">Museu Guggenheim</label>
+                <select id="m6" data-match-select data-correct="nova-iorque">
+                  <option value="">Escolher...</option>
+                  <option value="nova-iorque">Nova Iorque</option>
+                  <option value="buffalo">Buffalo</option>
+                  <option value="chicago">Chicago</option>
+                  <option value="oak-park">Oak Park</option>
+                </select>
+              </div>
+            </div>
+            <div class="cta-row">
+              <button class="btn btn-primary" id="checkMatchBtn" type="button">Validar associações</button>
+            </div>
+            <p class="feedback" id="matchFeedback"></p>
+          </article>
+        </div>
+
+        <article class="result-box hidden" id="finalResult">
+          <h2 class="result-title">Missão concluída</h2>
+          <p class="result-text" id="finalResultText"></p>
+        </article>
+      </section>
+
+      <footer class="site-footer reveal">
+       HCA | Francisca Ferreira | 2026  <span id="year"></span>
+      </footer>
+    </main>
+  </body>
+</html>
